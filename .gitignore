@@ -1,0 +1,23 @@
+# Environments
+venv/
+backend/venv/
+env/
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+archive/
